@@ -1,0 +1,36 @@
+name: coffee-break
+
+# swaps the joke in README.md once a day (07:47 IST); run it by hand from the Actions tab any time
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-writes
+  cancel-in-progress: false
+
+jobs:
+  brew:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Fetch a fresh joke
+        run: python3 scripts/coffee_break.py
+
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "nothing new"
+          else
+            git commit -m "coffee break: fresh joke"
+            git pull --rebase
+            git push
+          fi
