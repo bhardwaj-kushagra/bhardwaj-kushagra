@@ -145,7 +145,13 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> brewing... the joke bot runs once a day. if you're reading this, it overslept.
+> What do you call a group of 8 Hobbits?
+
+<details><summary><sub>punchline</sub></summary>
+
+> A Hobbyte.
+
+</details>
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
