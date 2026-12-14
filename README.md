@@ -145,7 +145,13 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Java and C were telling jokes. It was C's turn, so he writes something on the wall, points to it and says "Do you get the reference?" But Java didn't.
+> Why do Java programmers hate communism?
+
+<details><summary><sub>punchline</sub></summary>
+
+> They don't want to live in a classless society.
+
+</details>
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
