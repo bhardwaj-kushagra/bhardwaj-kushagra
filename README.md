@@ -145,13 +145,7 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why do Java programmers hate communism?
-
-<details><summary><sub>punchline</sub></summary>
-
-> They don't want to live in a classless society.
-
-</details>
+> I have a joke about Stack Overflow, but you would say it's a duplicate.
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
