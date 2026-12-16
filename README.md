@@ -145,7 +145,13 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> I have a joke about Stack Overflow, but you would say it's a duplicate.
+> Why is Linux safe?
+
+<details><summary><sub>punchline</sub></summary>
+
+> Hackers peak through Windows only.
+
+</details>
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
