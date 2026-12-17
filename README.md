@@ -145,11 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why is Linux safe?
+> Why did the database administrator leave his wife?
 
 <details><summary><sub>punchline</sub></summary>
 
-> Hackers peak through Windows only.
+> She had one-to-many relationships.
 
 </details>
 <!-- COFFEE-BREAK:END -->
