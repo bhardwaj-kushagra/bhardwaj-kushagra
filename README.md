@@ -145,13 +145,7 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why did the database administrator leave his wife?
-
-<details><summary><sub>punchline</sub></summary>
-
-> She had one-to-many relationships.
-
-</details>
+> Debugging: Removing the needles from the haystack.
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
