@@ -145,7 +145,7 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Debugging: Removing the needles from the haystack.
+> I've got a really good UDP joke to tell you but I don’t know if you'll get it.
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
