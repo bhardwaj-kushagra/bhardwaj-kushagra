@@ -145,11 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why are Assembly programmers always soaking wet?
+> Why are modern programming languages so materialistic?
 
 <details><summary><sub>punchline</sub></summary>
 
-> They work below C-level.
+> Because they are object-oriented.
 
 </details>
 <!-- COFFEE-BREAK:END -->
