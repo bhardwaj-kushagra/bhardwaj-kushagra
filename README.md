@@ -145,11 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why are modern programming languages so materialistic?
+> Why do programmers confuse Halloween and Christmas?
 
 <details><summary><sub>punchline</sub></summary>
 
-> Because they are object-oriented.
+> Because Oct 31 = Dec 25
 
 </details>
 <!-- COFFEE-BREAK:END -->
