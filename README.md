@@ -145,13 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> The six stages of debugging:
-> 1. That can't happen.
-> 2. That doesn't happen on my machine.
-> 3. That shouldn't happen.
-> 4. Why does that happen?
-> 5. Oh, I see.
-> 6. How did that ever work?
+> Knock knock.
+> Who's there?
+> Recursion.
+> Recursion who?
+> Knock knock.
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
