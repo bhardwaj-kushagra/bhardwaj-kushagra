@@ -145,11 +145,13 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Knock knock.
-> Who's there?
-> Recursion.
-> Recursion who?
-> Knock knock.
+> Why does no one like SQLrillex?
+
+<details><summary><sub>punchline</sub></summary>
+
+> He keeps dropping the database.
+
+</details>
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
