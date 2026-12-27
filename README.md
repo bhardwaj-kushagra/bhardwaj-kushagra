@@ -145,11 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why does no one like SQLrillex?
+> why do python programmers wear glasses?
 
 <details><summary><sub>punchline</sub></summary>
 
-> He keeps dropping the database.
+> Because they can't C.
 
 </details>
 <!-- COFFEE-BREAK:END -->
