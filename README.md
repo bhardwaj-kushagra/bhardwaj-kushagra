@@ -145,11 +145,11 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> why do python programmers wear glasses?
+> How did you make your friend rage?
 
 <details><summary><sub>punchline</sub></summary>
 
-> Because they can't C.
+> I implemented a greek question mark in his JavaScript code.
 
 </details>
 <!-- COFFEE-BREAK:END -->
