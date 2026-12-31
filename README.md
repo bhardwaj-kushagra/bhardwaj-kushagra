@@ -145,9 +145,13 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> A guy walks into a bar and asks for 1.4 root beers.
-> The bartender says "I'll have to charge you extra, that's a root beer float".
-> The guy says "In that case, better make it a double."
+> Why did the web developer walk out of a resturant in disgust?
+
+<details><summary><sub>punchline</sub></summary>
+
+> The seating was laid out in tables.
+
+</details>
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
