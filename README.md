@@ -145,13 +145,7 @@ these, apparently. grouped by the trouble they get me into.
 but before that, here's an unsolicited joke/fact:
 
 <!-- COFFEE-BREAK:START -->
-> Why did the web developer walk out of a resturant in disgust?
-
-<details><summary><sub>punchline</sub></summary>
-
-> The seating was laid out in tables.
-
-</details>
+> I'd tell you a joke about NAT but I would have to translate.
 <!-- COFFEE-BREAK:END -->
 
 <sub>(P.S. I don't write these. The API deserves both the credit and the blame.)</sub>
